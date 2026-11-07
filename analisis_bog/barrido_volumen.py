@@ -32,19 +32,27 @@ T_SIM = 10 * 24.0      # h, horizonte máximo simulado
 
 
 def tiempo_estacionario(t_h, bog):
-    """Primer t tal que |BOG(t+ventana) - BOG(t)| / BOG(t) < TOL_SS."""
-    for i, ti in enumerate(t_h):
-        j = np.searchsorted(t_h, ti + VENTANA_SS)
-        if j >= len(t_h):
-            break
-        if abs(bog[j] - bog[i]) / bog[i] < TOL_SS:
-            return ti, bog[i]
-    return np.nan, bog[-1]
+    """Primer t a partir del cual TODA ventana de VENTANA_SS horas cambia el BOG
+    menos que TOL_SS (relativo). Evita detectar mesetas transitorias tempranas."""
+    n = len(t_h)
+    cambio = np.full(n, np.inf)
+    for i in range(n):
+        j = np.searchsorted(t_h, t_h[i] + VENTANA_SS)
+        if j < n:
+            cambio[i] = abs(bog[j] - bog[i]) / bog[i]
+    ok = cambio < TOL_SS
+    validos = np.where(np.isfinite(cambio))[0]
+    if len(validos) == 0 or not ok[validos[-1]]:
+        return np.nan, bog[-1]
+    # último índice que falla dentro del tramo evaluable
+    fallas = np.where(~ok[validos])[0]
+    i_ss = validos[fallas[-1] + 1] if len(fallas) else validos[0]
+    return t_h[i_ss], bog[i_ss]
 
 
 def simular(producto, V, puerto, U=None, eta_w=None, LF=None, esp=None):
     p = par.PRODUCTOS[producto]
-    U = p["U"] if U is None else U
+    U = par.U_de_volumen(producto, V) if U is None else U
     eta_w = par.ETA_W if eta_w is None else eta_w
     LF = par.LF0 if LF is None else LF
     esp = p["espesor_aislacion"] if esp is None else esp

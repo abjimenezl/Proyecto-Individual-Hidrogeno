@@ -1,0 +1,10 @@
+{
+  "U_calibrado_W_m2K": 0.00200601579274587,
+  "k_eff_calibrado_W_mK": 0.0027226208932884686,
+  "LC39_BOR_modelo_pct_d": 0.06250000000000155,
+  "LC39_BOR_ref": 0.0625,
+  "LC39B_BOR_modelo_pct_d": 0.03997744753169437,
+  "LC39B_BOR_ref": 0.048,
+  "esfera40k_BOR_modelo_pct_d": 0.029914959871380577,
+  "esfera40k_BOR_ref": 0.04
+}

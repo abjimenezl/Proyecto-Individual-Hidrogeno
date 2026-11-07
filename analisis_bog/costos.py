@@ -101,16 +101,20 @@ def main():
             bor = np.array([r["BOR_ss_pct_dia"] for r in sel])
             ax.plot(V, bor, ls, marker="o", ms=3.5, color=COLOR_PRODUCTO[prod],
                     label=f"{par.PRODUCTOS[prod]['etiqueta']} – {par.PUERTOS[puerto]['nombre']}")
+    for datos, prod, mk in [(par.DATOS_BOR_LH2, "LH2", "s"), (par.DATOS_BOR_NH3, "NH3", "D")]:
+        for k, (Vd, bd, txt) in enumerate(datos):
+            ax.plot(Vd, bd, mk, ms=6, mfc="white", mec=COLOR_PRODUCTO[prod], mew=1.5,
+                    label=f"Datos reales/diseño {par.PRODUCTOS[prod]['etiqueta']}" if k == 0 else None)
     for Vref, txt in par.REFERENCIAS_VOLUMEN:
         ax.axvline(Vref, color="#A0AEC0", lw=0.8, ls=":")
-        ax.text(Vref, ax.get_ylim()[1] if False else 1.0, txt, rotation=90, fontsize=7,
+        ax.text(Vref, 0.98, txt, rotation=90, fontsize=7,
                 color="#4A5568", va="top", ha="right", transform=ax.get_xaxis_transform())
     ax.set_xscale("log")
     ax.set_yscale("log")
     ax.set_xlabel("Volumen del estanque esférico / m³")
     ax.set_ylabel("BOR en estado estacionario / % día⁻¹")
     ax.set_title("Tasa de boil-off vs. volumen", loc="left")
-    ax.legend(frameon=False, fontsize=8)
+    ax.legend(frameon=False, fontsize=7.5, loc="lower left")
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, "fig4_BOR_vs_volumen.png"), dpi=200)
     plt.close(fig)

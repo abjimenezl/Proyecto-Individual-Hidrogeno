@@ -42,11 +42,11 @@ def main():
         base = c0["c_total"]
         s = p["sens"]
         casos = [
-            ("U (insulación)", ({"U": p["U"] * s["U"][0]}, None), ({"U": p["U"] * s["U"][1]}, None),
+            ("U (aislación)", ({"U": par.U_de_volumen(prod, V, s["U"][0])}, None), ({"U": par.U_de_volumen(prod, V, s["U"][1])}, None),
              f"×{s['U'][0]} / ×{s['U'][1]}"),
-            ("η_w", ({"eta_w": s["eta_w"][0]}, None), ({"eta_w": s["eta_w"][1]}, None),
+            ("$\\eta_w$", ({"eta_w": s["eta_w"][0]}, None), ({"eta_w": s["eta_w"][1]}, None),
              f"{s['eta_w'][0]} / {s['eta_w'][1]}"),
-            ("LF₀", ({"LF": s["LF"][0]}, None), ({"LF": s["LF"][1]}, None),
+            ("LF₀ (masa almacenada)", ({"LF": s["LF"][0]}, None), ({"LF": s["LF"][1]}, None),
              f"{s['LF'][0]} / {s['LF'][1]}"),
             ("Precio producto", (None, {"precio": s["precio"][0]}), (None, {"precio": s["precio"][1]}),
              f"{s['precio'][0]} / {s['precio'][1]} USD/kg"),
@@ -84,8 +84,8 @@ def main():
         ax.set_yticklabels([f"{o[0]}  {o[1]}".strip() for o in orden], fontsize=8)
         ax.axvline(0, color="#1A202C", lw=0.8)
         ax.set_xlabel("Variación del costo nivelado / %")
-        ax.set_title(f"Sensibilidad – {p['etiqueta']}, {V:,.0f} m³ "
-                     f"(base {base:.3g} USD kg⁻¹ año⁻¹)".replace(",", " "), loc="left")
+        ax.set_title(f"Sensibilidad – {p['etiqueta']}, {V:,.0f} m³\n"
+                     f"base {base:.3g} USD kg⁻¹ año⁻¹".replace(",", " "), loc="left")
         ax.grid(axis="y", visible=False)
         fig.tight_layout()
         fig.savefig(os.path.join(FIG, f"fig6_tornado_{prod}.png"), dpi=200)
