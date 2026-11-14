@@ -1,0 +1,134 @@
+[
+  {
+    "producto": "LH2",
+    "V_m3": 1000,
+    "H_d": 7,
+    "m_BOG_transiente_kg": 434.75905413751025,
+    "m_BOG_atajo_kg": 433.18217387118113,
+    "error_atajo_pct": -0.36270211081800285,
+    "LF_fin_transiente": 0.9437813297822308,
+    "LF_fin_atajo": 0.9438907144135109,
+    "balance_E": -7.877107241683038e-05
+  },
+  {
+    "producto": "LH2",
+    "V_m3": 1000,
+    "H_d": 15,
+    "m_BOG_transiente_kg": 928.009696864523,
+    "m_BOG_atajo_kg": 927.0095539266448,
+    "error_atajo_pct": -0.10777289733688855,
+    "LF_fin_transiente": 0.9366930048841156,
+    "LF_fin_atajo": 0.9369567664500806,
+    "balance_E": -7.877107241683038e-05
+  },
+  {
+    "producto": "LH2",
+    "V_m3": 1000,
+    "H_d": 30,
+    "m_BOG_transiente_kg": 1849.3870113271187,
+    "m_BOG_atajo_kg": 1849.6641114614565,
+    "error_atajo_pct": 0.014983350301522869,
+    "LF_fin_transiente": 0.9234534783365622,
+    "LF_fin_atajo": 0.9240926128385168,
+    "balance_E": -7.877107241683038e-05
+  },
+  {
+    "producto": "LH2",
+    "V_m3": 40000,
+    "H_d": 7,
+    "m_BOG_transiente_kg": 4562.38036139356,
+    "m_BOG_atajo_kg": 4490.764716769788,
+    "error_atajo_pct": -1.56969912525875,
+    "LF_fin_transiente": 0.948391463684967,
+    "LF_fin_atajo": 0.9484146288133783,
+    "balance_E": -9.039228094167525e-05
+  },
+  {
+    "producto": "LH2",
+    "V_m3": 40000,
+    "H_d": 15,
+    "m_BOG_transiente_kg": 9675.12871619314,
+    "m_BOG_atajo_kg": 9619.74892502946,
+    "error_atajo_pct": -0.5723933271398307,
+    "LF_fin_transiente": 0.9465545670615189,
+    "LF_fin_atajo": 0.9466060153867708,
+    "balance_E": -9.039228094167525e-05
+  },
+  {
+    "producto": "LH2",
+    "V_m3": 40000,
+    "H_d": 30,
+    "m_BOG_transiente_kg": 19251.003593412694,
+    "m_BOG_atajo_kg": 19228.2024102511,
+    "error_atajo_pct": -0.11844152981923539,
+    "LF_fin_transiente": 0.9431142474370361,
+    "LF_fin_atajo": 0.9432241561751784,
+    "balance_E": -9.039228094167525e-05
+  },
+  {
+    "producto": "NH3",
+    "V_m3": 1000,
+    "H_d": 7,
+    "m_BOG_transiente_kg": 2169.5419804836856,
+    "m_BOG_atajo_kg": 2169.194713505317,
+    "error_atajo_pct": -0.016006465027762484,
+    "LF_fin_transiente": 0.9468152163666496,
+    "LF_fin_atajo": 0.9468178957682294,
+    "balance_E": -5.400759029712906e-05
+  },
+  {
+    "producto": "NH3",
+    "V_m3": 1000,
+    "H_d": 15,
+    "m_BOG_transiente_kg": 4639.566266863956,
+    "m_BOG_atajo_kg": 4641.541920209825,
+    "error_atajo_pct": 0.04258271640560363,
+    "LF_fin_transiente": 0.9431870290591576,
+    "LF_fin_atajo": 0.9431942546325576,
+    "balance_E": -5.400759029712906e-05
+  },
+  {
+    "producto": "NH3",
+    "V_m3": 1000,
+    "H_d": 30,
+    "m_BOG_transiente_kg": 9249.68406613951,
+    "m_BOG_atajo_kg": 9254.018399087918,
+    "error_atajo_pct": 0.04685925397467372,
+    "LF_fin_transiente": 0.936415304123788,
+    "LF_fin_atajo": 0.936437265233543,
+    "balance_E": -5.400759029712906e-05
+  },
+  {
+    "producto": "NH3",
+    "V_m3": 54000,
+    "H_d": 7,
+    "m_BOG_transiente_kg": 29931.119938649237,
+    "m_BOG_atajo_kg": 29860.509904917613,
+    "error_atajo_pct": -0.23590842533240952,
+    "LF_fin_transiente": 0.9491879995206559,
+    "LF_fin_atajo": 0.9491887683543562,
+    "balance_E": -2.9404967381658525e-05
+  },
+  {
+    "producto": "NH3",
+    "V_m3": 54000,
+    "H_d": 15,
+    "m_BOG_transiente_kg": 63996.75750563294,
+    "m_BOG_atajo_kg": 63956.04187388026,
+    "error_atajo_pct": -0.06362139792643884,
+    "LF_fin_transiente": 0.9482613610902104,
+    "LF_fin_atajo": 0.9482624946841695,
+    "balance_E": -2.9404967381658525e-05
+  },
+  {
+    "producto": "NH3",
+    "V_m3": 54000,
+    "H_d": 30,
+    "m_BOG_transiente_kg": 127788.76812709868,
+    "m_BOG_atajo_kg": 127809.11289680198,
+    "error_atajo_pct": 0.01592062432518304,
+    "LF_fin_transiente": 0.9465261203660631,
+    "LF_fin_atajo": 0.9465281671838365,
+    "balance_E": -2.9404967381658525e-05
+  }
+]

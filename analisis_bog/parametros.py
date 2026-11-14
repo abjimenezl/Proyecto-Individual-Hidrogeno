@@ -106,3 +106,25 @@ DATOS_BOR_NH3 = [
     (5000 / 0.682, 0.04, "Diseño 5 000 t (≤)"),
     (48400 / 0.682, 0.02, "48 400 t (Cardiff)"),
 ]
+
+# ---------------------------------------------------------------------------
+# Horizontes de almacenamiento sin carga/descarga y relicuefacción del BOG
+# ---------------------------------------------------------------------------
+HORIZONTES_D = [7, 15, 30]
+
+PRECIO_ELECTRICIDAD = 0.10      # USD/kWh; ~90 CLP/kWh industrial Chile, feb-2026 (Intratec)
+CEPCI = {2016: 541.7, 2022: 816.0, 2023: 797.9}
+
+# Relicuefactor, CAPEX = C0 * (X / X0)^n * (CEPCI_2023 / CEPCI_base) * f_BOG
+#   LH2: X = capacidad (t/d de BOG). Curva DOE de licuefactores: 30 MUSD a 6 t/d y
+#        490 MUSD a 200 t/d (USD-2016)  ->  n = ln(490/30)/ln(200/6) = 0.80.
+#        Extrapolada bajo 6 t/d (las capacidades de BOG aquí son 0.02–1.8 t/d).
+#        Consumo 8.22–10.80 kWh/kg para relicuefacción de BOG (Energies 14 (2021) 4566).
+#   NH3: X = potencia de compresión (kW) = BOG * SEC. Cardiff/ORCA (2022): compresor
+#        67 kW 0.4 MUSD + condensador 0.3 MUSD; SEC 51.1 kW / 9.28 t/d = 0.132 kWh/kg.
+RELICUEFACCION = {
+    "LH2": {"C0": 30e6, "X0": 6.0, "n": 0.80, "anio": 2016, "f_BOG": 1.0,
+            "SEC": 9.0, "SEC_rango": (8.22, 10.80), "f_om": 0.04, "margen": 1.2},
+    "NH3": {"C0": 0.7e6, "X0": 67.0, "n": 0.60, "anio": 2022, "f_BOG": 1.0,
+            "SEC": 0.132, "SEC_rango": (0.132, 0.30), "f_om": 0.04, "margen": 1.2},
+}

@@ -1,0 +1,80 @@
+LH2 V=    100 H= 7 d  LF_med=0.9422  BOG=   0.659 kg/h  costo BOR=      0.6 kUSD  payback=73.79 a
+LH2 V=    100 H=15 d  LF_med=0.9335  BOG=   0.657 kg/h  costo BOR=      1.2 kUSD  payback=73.97 a
+LH2 V=    100 H=30 d  LF_med=0.9175  BOG=   0.654 kg/h  costo BOR=      2.4 kUSD  payback=74.28 a
+LH2 V=    300 H= 7 d  LF_med=0.9451  BOG=   1.248 kg/h  costo BOR=      1.0 kUSD  payback=47.98 a
+LH2 V=    300 H=15 d  LF_med=0.9395  BOG=   1.245 kg/h  costo BOR=      2.2 kUSD  payback=48.03 a
+LH2 V=    300 H=30 d  LF_med=0.9293  BOG=   1.241 kg/h  costo BOR=      4.5 kUSD  payback=48.14 a
+LH2 V=   1000 H= 7 d  LF_med=0.9469  BOG=   2.578 kg/h  costo BOR=      2.2 kUSD  payback=32.95 a
+LH2 V=   1000 H=15 d  LF_med=0.9435  BOG=   2.575 kg/h  costo BOR=      4.6 kUSD  payback=32.97 a
+LH2 V=   1000 H=30 d  LF_med=0.9370  BOG=   2.569 kg/h  costo BOR=      9.2 kUSD  payback=33.01 a
+LH2 V=   2500 H= 7 d  LF_med=0.9478  BOG=   4.547 kg/h  costo BOR=      3.8 kUSD  payback=25.77 a
+LH2 V=   2500 H=15 d  LF_med=0.9454  BOG=   4.543 kg/h  costo BOR=      8.2 kUSD  payback=25.78 a
+LH2 V=   2500 H=30 d  LF_med=0.9408  BOG=   4.535 kg/h  costo BOR=     16.3 kUSD  payback=25.80 a
+LH2 V=   3218 H= 7 d  LF_med=0.9480  BOG=   5.327 kg/h  costo BOR=      4.5 kUSD  payback=24.19 a
+LH2 V=   3218 H=15 d  LF_med=0.9458  BOG=   5.322 kg/h  costo BOR=      9.6 kUSD  payback=24.20 a
+LH2 V=   3218 H=30 d  LF_med=0.9416  BOG=   5.314 kg/h  costo BOR=     19.1 kUSD  payback=24.22 a
+LH2 V=   4732 H= 7 d  LF_med=0.9483  BOG=   6.793 kg/h  costo BOR=      5.7 kUSD  payback=22.03 a
+LH2 V=   4732 H=15 d  LF_med=0.9464  BOG=   6.788 kg/h  costo BOR=     12.2 kUSD  payback=22.04 a
+LH2 V=   4732 H=30 d  LF_med=0.9427  BOG=   6.778 kg/h  costo BOR=     24.4 kUSD  payback=22.05 a
+LH2 V=  10000 H= 7 d  LF_med=0.9487  BOG=  10.933 kg/h  costo BOR=      9.2 kUSD  payback=18.55 a
+LH2 V=  10000 H=15 d  LF_med=0.9472  BOG=  10.928 kg/h  costo BOR=     19.7 kUSD  payback=18.55 a
+LH2 V=  10000 H=30 d  LF_med=0.9445  BOG=  10.916 kg/h  costo BOR=     39.3 kUSD  payback=18.56 a
+LH2 V=  20000 H= 7 d  LF_med=0.9490  BOG=  17.066 kg/h  costo BOR=     14.3 kUSD  payback=15.96 a
+LH2 V=  20000 H=15 d  LF_med=0.9478  BOG=  17.059 kg/h  costo BOR=     30.7 kUSD  payback=15.96 a
+LH2 V=  20000 H=30 d  LF_med=0.9457  BOG=  17.045 kg/h  costo BOR=     61.4 kUSD  payback=15.97 a
+LH2 V=  40000 H= 7 d  LF_med=0.9492  BOG=  26.731 kg/h  costo BOR=     22.5 kUSD  payback=13.83 a
+LH2 V=  40000 H=15 d  LF_med=0.9483  BOG=  26.722 kg/h  costo BOR=     48.1 kUSD  payback=13.83 a
+LH2 V=  40000 H=30 d  LF_med=0.9466  BOG=  26.706 kg/h  costo BOR=     96.1 kUSD  payback=13.83 a
+LH2 V=  50000 H= 7 d  LF_med=0.9493  BOG=  30.905 kg/h  costo BOR=     26.0 kUSD  payback=13.23 a
+LH2 V=  50000 H=15 d  LF_med=0.9484  BOG=  30.895 kg/h  costo BOR=     55.6 kUSD  payback=13.23 a
+LH2 V=  50000 H=30 d  LF_med=0.9469  BOG=  30.878 kg/h  costo BOR=    111.2 kUSD  payback=13.23 a
+LH2 V= 100000 H= 7 d  LF_med=0.9494  BOG=  48.588 kg/h  costo BOR=     40.8 kUSD  payback=11.55 a
+LH2 V= 100000 H=15 d  LF_med=0.9488  BOG=  48.578 kg/h  costo BOR=     87.4 kUSD  payback=11.55 a
+LH2 V= 100000 H=30 d  LF_med=0.9475  BOG=  48.557 kg/h  costo BOR=    174.8 kUSD  payback=11.56 a
+LH2 V= 200000 H= 7 d  LF_med=0.9495  BOG=  76.573 kg/h  costo BOR=     64.3 kUSD  payback=10.14 a
+LH2 V= 200000 H=15 d  LF_med=0.9490  BOG=  76.559 kg/h  costo BOR=    137.8 kUSD  payback=10.14 a
+LH2 V= 200000 H=30 d  LF_med=0.9481  BOG=  76.536 kg/h  costo BOR=    275.5 kUSD  payback=10.14 a
+NH3 V=    100 H= 7 d  LF_med=0.9464  BOG=   2.939 kg/h  costo BOR=      0.3 kUSD  payback=2.13 a
+NH3 V=    100 H=15 d  LF_med=0.9423  BOG=   2.929 kg/h  costo BOR=      0.7 kUSD  payback=2.13 a
+NH3 V=    100 H=30 d  LF_med=0.9347  BOG=   2.911 kg/h  costo BOR=      1.5 kUSD  payback=2.14 a
+NH3 V=    300 H= 7 d  LF_med=0.9476  BOG=   5.927 kg/h  costo BOR=      0.7 kUSD  payback=1.58 a
+NH3 V=    300 H=15 d  LF_med=0.9448  BOG=   5.914 kg/h  costo BOR=      1.5 kUSD  payback=1.58 a
+NH3 V=    300 H=30 d  LF_med=0.9397  BOG=   5.887 kg/h  costo BOR=      3.0 kUSD  payback=1.58 a
+NH3 V=   1000 H= 7 d  LF_med=0.9484  BOG=  12.912 kg/h  costo BOR=      1.5 kUSD  payback=1.14 a
+NH3 V=   1000 H=15 d  LF_med=0.9466  BOG=  12.893 kg/h  costo BOR=      3.2 kUSD  payback=1.14 a
+NH3 V=   1000 H=30 d  LF_med=0.9432  BOG=  12.853 kg/h  costo BOR=      6.5 kUSD  payback=1.14 a
+NH3 V=   3000 H= 7 d  LF_med=0.9489  BOG=  26.454 kg/h  costo BOR=      3.1 kUSD  payback=0.84 a
+NH3 V=   3000 H=15 d  LF_med=0.9477  BOG=  26.422 kg/h  costo BOR=      6.7 kUSD  payback=0.84 a
+NH3 V=   3000 H=30 d  LF_med=0.9454  BOG=  26.368 kg/h  costo BOR=     13.3 kUSD  payback=0.84 a
+NH3 V=  10000 H= 7 d  LF_med=0.9493  BOG=  58.345 kg/h  costo BOR=      6.9 kUSD  payback=0.61 a
+NH3 V=  10000 H=15 d  LF_med=0.9485  BOG=  58.297 kg/h  costo BOR=     14.7 kUSD  payback=0.61 a
+NH3 V=  10000 H=30 d  LF_med=0.9469  BOG=  58.216 kg/h  costo BOR=     29.3 kUSD  payback=0.61 a
+NH3 V=  30000 H= 7 d  LF_med=0.9495  BOG= 120.466 kg/h  costo BOR=     14.2 kUSD  payback=0.45 a
+NH3 V=  30000 H=15 d  LF_med=0.9489  BOG= 120.410 kg/h  costo BOR=     30.3 kUSD  payback=0.45 a
+NH3 V=  30000 H=30 d  LF_med=0.9479  BOG= 120.279 kg/h  costo BOR=     60.6 kUSD  payback=0.45 a
+NH3 V=  54000 H= 7 d  LF_med=0.9496  BOG= 177.741 kg/h  costo BOR=     20.9 kUSD  payback=0.39 a
+NH3 V=  54000 H=15 d  LF_med=0.9491  BOG= 177.656 kg/h  costo BOR=     44.8 kUSD  payback=0.39 a
+NH3 V=  54000 H=30 d  LF_med=0.9483  BOG= 177.513 kg/h  costo BOR=     89.5 kUSD  payback=0.39 a
+NH3 V= 100000 H= 7 d  LF_med=0.9497  BOG= 267.364 kg/h  costo BOR=     31.4 kUSD  payback=0.33 a
+NH3 V= 100000 H=15 d  LF_med=0.9493  BOG= 267.258 kg/h  costo BOR=     67.3 kUSD  payback=0.33 a
+NH3 V= 100000 H=30 d  LF_med=0.9486  BOG= 267.082 kg/h  costo BOR=    134.6 kUSD  payback=0.33 a
+validación LH2   1000 H= 7: transiente     0.43 t, atajo     0.43 t, error -0.36 %
+validación LH2   1000 H=15: transiente     0.93 t, atajo     0.93 t, error -0.11 %
+validación LH2   1000 H=30: transiente     1.85 t, atajo     1.85 t, error +0.01 %
+validación LH2  40000 H= 7: transiente     4.56 t, atajo     4.49 t, error -1.57 %
+validación LH2  40000 H=15: transiente     9.68 t, atajo     9.62 t, error -0.57 %
+validación LH2  40000 H=30: transiente    19.25 t, atajo    19.23 t, error -0.12 %
+validación NH3   1000 H= 7: transiente     2.17 t, atajo     2.17 t, error -0.02 %
+validación NH3   1000 H=15: transiente     4.64 t, atajo     4.64 t, error +0.04 %
+validación NH3   1000 H=30: transiente     9.25 t, atajo     9.25 t, error +0.05 %
+validación NH3  54000 H= 7: transiente    29.93 t, atajo    29.86 t, error -0.24 %
+validación NH3  54000 H=15: transiente    64.00 t, atajo    63.96 t, error -0.06 %
+validación NH3  54000 H=30: transiente   127.79 t, atajo   127.81 t, error +0.02 %
+LH2 Precio producto        3.0 / 8.0 USD/kg         base 13.83 a  [6.48, 57.11]
+LH2 CAPEX relicuefactor    ×0.5 / ×2                base 13.83 a  [5.42, 61.96]
+LH2 Consumo específico     8.22 / 10.8 kWh/kg       base 13.83 a  [13.44, 14.85]
+LH2 Precio electricidad    0.06 / 0.15 USD/kWh      base 13.83 a  [12.17, 16.68]
+NH3 Precio producto        0.4 / 1.4 USD/kg         base 0.39 a  [0.19, 0.69]
+NH3 CAPEX relicuefactor    ×0.5 / ×2                base 0.39 a  [0.19, 0.79]
+NH3 Consumo específico     0.132 / 0.3 kWh/kg       base 0.39 a  [0.39, 0.40]
+NH3 Precio electricidad    0.06 / 0.15 USD/kWh      base 0.39 a  [0.38, 0.39]
