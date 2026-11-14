@@ -1,0 +1,69 @@
+
+=== LH2 (caso base, ref. 4732 m3) ===
+ 2000 ×     100  LF 0.950  BOG  11582.0 t/a  BOR 0.2357 %/d  CAPEX   3531.9 M (est.  3338.1, reliq 193.8)  OPEX  18.18 M/a  dominada (mayor CAPEX y OPEX)
+  667 ×     300  LF 0.950  BOG   7303.1 t/a  BOR 0.1486 %/d  CAPEX   2336.3 M (est.  2202.3, reliq 134.0)  OPEX  11.93 M/a  dominada (mayor CAPEX y OPEX)
+  200 ×    1000  LF 0.950  BOG   4522.7 t/a  BOR 0.0920 %/d  CAPEX   1486.1 M (est.  1394.8, reliq  91.3)  OPEX   7.72 M/a  dominada (mayor CAPEX y OPEX)
+   80 ×    2500  LF 0.950  BOG   3189.5 t/a  BOR 0.0649 %/d  CAPEX   1054.6 M (est.   985.5, reliq  69.1)  OPEX   5.63 M/a  dominada (mayor CAPEX y OPEX)
+   63 ×    3218  LF 0.937  BOG   2928.0 t/a  BOR 0.0596 %/d  CAPEX    972.4 M (est.   907.9, reliq  64.5)  OPEX   5.22 M/a  dominada (mayor CAPEX y OPEX)
+   43 ×    4732  LF 0.934  BOG   2545.2 t/a  BOR 0.0518 %/d  CAPEX    845.0 M (est.   787.3, reliq  57.7)  OPEX   4.60 M/a  referencia
+   20 ×   10000  LF 0.950  BOG   1916.5 t/a  BOR 0.0390 %/d  CAPEX    628.7 M (est.   582.8, reliq  46.0)  OPEX   3.56 M/a  dominante (menor CAPEX y OPEX)
+   10 ×   20000  LF 0.950  BOG   1495.5 t/a  BOR 0.0304 %/d  CAPEX    485.8 M (est.   448.1, reliq  37.7)  OPEX   2.85 M/a  dominante (menor CAPEX y OPEX)
+    5 ×   40000  LF 0.950  BOG   1171.2 t/a  BOR 0.0238 %/d  CAPEX    375.6 M (est.   344.6, reliq  31.0)  OPEX   2.29 M/a  dominante (menor CAPEX y OPEX)
+    4 ×   50000  LF 0.950  BOG   1083.2 t/a  BOR 0.0220 %/d  CAPEX    345.8 M (est.   316.7, reliq  29.1)  OPEX   2.14 M/a  dominante (menor CAPEX y OPEX)
+    2 ×  100000  LF 0.950  BOG    851.4 t/a  BOR 0.0173 %/d  CAPEX    267.5 M (est.   243.5, reliq  24.0)  OPEX   1.73 M/a  dominante (menor CAPEX y OPEX)
+    1 ×  200000  LF 0.950  BOG    670.9 t/a  BOR 0.0137 %/d  CAPEX    207.1 M (est.   187.2, reliq  19.8)  OPEX   1.40 M/a  dominante (menor CAPEX y OPEX)
+
+=== NH3 (caso base, ref. 54000 m3) ===
+ 2000 ×     100  LF 0.950  BOG  51643.5 t/a  BOR 0.1092 %/d  CAPEX   1838.4 M (est.  1835.1, reliq   3.3)  OPEX   0.81 M/a  dominada (mayor CAPEX y OPEX)
+  667 ×     300  LF 0.950  BOG  34691.1 t/a  BOR 0.0734 %/d  CAPEX   1185.7 M (est.  1183.1, reliq   2.6)  OPEX   0.56 M/a  dominada (mayor CAPEX y OPEX)
+  200 ×    1000  LF 0.950  BOG  22655.7 t/a  BOR 0.0479 %/d  CAPEX    732.6 M (est.   730.6, reliq   2.0)  OPEX   0.38 M/a  dominada (mayor CAPEX y OPEX)
+   67 ×    3000  LF 0.945  BOG  15472.3 t/a  BOR 0.0327 %/d  CAPEX    474.7 M (est.   473.1, reliq   1.6)  OPEX   0.27 M/a  dominada (mayor CAPEX y OPEX)
+   20 ×   10000  LF 0.950  BOG  10228.0 t/a  BOR 0.0216 %/d  CAPEX    292.1 M (est.   290.8, reliq   1.3)  OPEX   0.19 M/a  dominada (mayor CAPEX y OPEX)
+    7 ×   30000  LF 0.905  BOG   7093.7 t/a  BOR 0.0150 %/d  CAPEX    197.8 M (est.   196.8, reliq   1.0)  OPEX   0.13 M/a  dominada (mayor CAPEX y OPEX)
+    4 ×   54000  LF 0.880  BOG   5849.1 t/a  BOR 0.0124 %/d  CAPEX    160.9 M (est.   160.0, reliq   0.9)  OPEX   0.11 M/a  referencia
+    2 ×  100000  LF 0.950  BOG   4685.5 t/a  BOR 0.0099 %/d  CAPEX    116.6 M (est.   115.8, reliq   0.8)  OPEX   0.09 M/a  dominante (menor CAPEX y OPEX)
+    1 ×  200000  LF 0.950  BOG   3710.2 t/a  BOR 0.0078 %/d  CAPEX     88.4 M (est.    87.7, reliq   0.7)  OPEX   0.08 M/a  dominante (menor CAPEX y OPEX)
+
+Óptimo por horizonte (V de cada estanque, m3):
+LH2 n=0.621 prima=0.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=0.621 prima=0.5: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=0.621 prima=1.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=0.621 prima=2.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=0.75 prima=0.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=0.75 prima=0.5: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=0.75 prima=1.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=0.75 prima=2.0: 1a:4732  3a:4732  5a:4732  10a:4732  15a:4732  20a:4732  25a:4732
+LH2 n=0.9 prima=0.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=0.9 prima=0.5: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=0.9 prima=1.0: 1a:4732  3a:4732  5a:4732  10a:4732  15a:4732  20a:4732  25a:4732
+LH2 n=0.9 prima=2.0: 1a:4732  3a:4732  5a:4732  10a:4732  15a:4732  20a:4732  25a:4732
+LH2 n=1.0 prima=0.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 n=1.0 prima=0.5: 1a:4732  3a:4732  5a:4732  10a:4732  15a:4732  20a:4732  25a:4732
+LH2 n=1.0 prima=1.0: 1a:4732  3a:4732  5a:4732  10a:4732  15a:4732  20a:4732  25a:4732
+LH2 n=1.0 prima=2.0: 1a:4732  3a:4732  5a:4732  10a:4732  15a:4732  20a:4732  25a:4732
+LH2 n=0.621 prima=base + O&M estanques: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+NH3 n=0.6 prima=0.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+NH3 n=0.6 prima=0.5: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+NH3 n=0.6 prima=1.0: 1a:54000  3a:54000  5a:54000  10a:54000  15a:54000  20a:54000  25a:54000
+NH3 n=0.6 prima=2.0: 1a:54000  3a:54000  5a:54000  10a:54000  15a:54000  20a:54000  25a:54000
+NH3 n=0.75 prima=0.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+NH3 n=0.75 prima=0.5: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+NH3 n=0.75 prima=1.0: 1a:54000  3a:54000  5a:54000  10a:54000  15a:54000  20a:54000  25a:54000
+NH3 n=0.75 prima=2.0: 1a:54000  3a:54000  5a:54000  10a:54000  15a:54000  20a:54000  25a:54000
+NH3 n=0.9 prima=0.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+NH3 n=0.9 prima=0.5: 1a:54000  3a:54000  5a:54000  10a:54000  15a:54000  20a:54000  25a:54000
+NH3 n=0.9 prima=1.0: 1a:54000  3a:54000  5a:54000  10a:54000  15a:54000  20a:54000  25a:54000
+NH3 n=0.9 prima=2.0: 1a:54000  3a:54000  5a:54000  10a:54000  15a:54000  20a:54000  25a:54000
+NH3 n=1.0 prima=0.0: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+NH3 n=1.0 prima=0.5: 1a:10000  3a:10000  5a:10000  10a:10000  15a:10000  20a:10000  25a:10000
+NH3 n=1.0 prima=1.0: 1a:10000  3a:10000  5a:10000  10a:10000  15a:10000  20a:10000  25a:10000
+NH3 n=1.0 prima=2.0: 1a:10000  3a:10000  5a:10000  10a:10000  15a:10000  20a:10000  25a:10000
+NH3 n=0.6 prima=base + O&M estanques: 1a:200000  3a:200000  5a:200000  10a:200000  15a:200000  20a:200000  25a:200000
+LH2 20 x 10000: ahorro 1.03 M/a (energía 0.57)  dCAPEX base -216 M  justificable 5a 4.1 M (0.5 %)  25a 11.0 M (1.3 %)
+LH2 10 x 20000: ahorro 1.74 M/a (energía 0.94)  dCAPEX base -359 M  justificable 5a 7.0 M (0.8 %)  25a 18.6 M (2.2 %)
+LH2 5 x 40000: ahorro 2.30 M/a (energía 1.24)  dCAPEX base -469 M  justificable 5a 9.2 M (1.1 %)  25a 24.6 M (2.9 %)
+LH2 4 x 50000: ahorro 2.46 M/a (energía 1.32)  dCAPEX base -499 M  justificable 5a 9.8 M (1.2 %)  25a 26.2 M (3.1 %)
+LH2 2 x 100000: ahorro 2.87 M/a (energía 1.52)  dCAPEX base -577 M  justificable 5a 11.5 M (1.4 %)  25a 30.6 M (3.6 %)
+LH2 1 x 200000: ahorro 3.20 M/a (energía 1.69)  dCAPEX base -638 M  justificable 5a 12.8 M (1.5 %)  25a 34.2 M (4.0 %)
+NH3 2 x 100000: ahorro 0.02 M/a (energía 0.02)  dCAPEX base -44 M  justificable 5a 0.1 M (0.0 %)  25a 0.2 M (0.1 %)
+NH3 1 x 200000: ahorro 0.04 M/a (energía 0.03)  dCAPEX base -72 M  justificable 5a 0.1 M (0.1 %)  25a 0.4 M (0.2 %)

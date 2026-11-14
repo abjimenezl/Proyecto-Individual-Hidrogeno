@@ -122,6 +122,18 @@ CEPCI = {2016: 541.7, 2022: 816.0, 2023: 797.9}
 #        Consumo 8.22–10.80 kWh/kg para relicuefacción de BOG (Energies 14 (2021) 4566).
 #   NH3: X = potencia de compresión (kW) = BOG * SEC. Cardiff/ORCA (2022): compresor
 #        67 kW 0.4 MUSD + condensador 0.3 MUSD; SEC 51.1 kW / 9.28 t/d = 0.132 kWh/kg.
+# ---------------------------------------------------------------------------
+# Comparación de configuraciones a capacidad fija
+# ---------------------------------------------------------------------------
+V_TOTAL = 200000.0               # m3, capacidad total de referencia (estanque mayor de LH2)
+# Mayor tamaño con precedente construido (referencia y umbral de prima "primero en su tipo")
+#   LH2: NASA LC-39B, 4 732 m3 útiles (2022).
+#   NH3: estanques refrigerados de hasta ~50 kt (≈ 73 300 m3) [PtX24]; se usa 54 000 m3,
+#        el mayor volumen simulado dentro de ese rango.
+V_PROBADO = {"LH2": 4732.0, "NH3": 73300.0}
+V_REFERENCIA = {"LH2": 4732.0, "NH3": 54000.0}
+F_OM_TANQUES = 0.03              # fracción del CAPEX de estanques por año (sólo en sensibilidad)
+
 RELICUEFACCION = {
     "LH2": {"C0": 30e6, "X0": 6.0, "n": 0.80, "anio": 2016, "f_BOG": 1.0,
             "SEC": 9.0, "SEC_rango": (8.22, 10.80), "f_om": 0.04, "margen": 1.2},
