@@ -1,0 +1,29 @@
+producto,escenario,duracion_a,V_min_m3,texto
+LH2,base,1,nan,ninguno
+LH2,base,3,nan,ninguno
+LH2,base,5,nan,ninguno
+LH2,base,10,nan,ninguno
+LH2,base,15,nan,ninguno
+LH2,base,20,nan,ninguno
+LH2,base,25,153078.20557085055,≥ 153 078
+LH2,CAPEX relicuefactor ×0.5,1,nan,ninguno
+LH2,CAPEX relicuefactor ×0.5,3,nan,ninguno
+LH2,CAPEX relicuefactor ×0.5,5,nan,ninguno
+LH2,CAPEX relicuefactor ×0.5,10,10562.021142897722,≥ 10 562
+LH2,CAPEX relicuefactor ×0.5,15,2473.999435277004,≥ 2 474
+LH2,CAPEX relicuefactor ×0.5,20,1109.30174744768,≥ 1 109
+LH2,CAPEX relicuefactor ×0.5,25,675.1566063096972,≥ 675
+NH3,base,1,2196.385372416547,≥ 2 196
+NH3,base,3,100.0,todos (≥ 100)
+NH3,base,5,100.0,todos (≥ 100)
+NH3,base,10,100.0,todos (≥ 100)
+NH3,base,15,100.0,todos (≥ 100)
+NH3,base,20,100.0,todos (≥ 100)
+NH3,base,25,100.0,todos (≥ 100)
+NH3,CAPEX relicuefactor ×0.5,1,151.67168884709224,≥ 152
+NH3,CAPEX relicuefactor ×0.5,3,100.0,todos (≥ 100)
+NH3,CAPEX relicuefactor ×0.5,5,100.0,todos (≥ 100)
+NH3,CAPEX relicuefactor ×0.5,10,100.0,todos (≥ 100)
+NH3,CAPEX relicuefactor ×0.5,15,100.0,todos (≥ 100)
+NH3,CAPEX relicuefactor ×0.5,20,100.0,todos (≥ 100)
+NH3,CAPEX relicuefactor ×0.5,25,100.0,todos (≥ 100)
