@@ -92,6 +92,47 @@ def escala():
     plt.close(fig)
 
 
+def barras_realistas():
+    """Inversión (estanques + relicuefactor) y BOG total de LH2 para 200 000 m3 con
+    tamaños de estanque con respaldo real: el mayor construido, 10 000, 40 000 (ofrecido
+    comercialmente) y 200 000 m3 (concepto)."""
+    with open(os.path.join(HERE, "resultados", "configuraciones_200k.csv")) as f:
+        filas = {float(r["V_m3"]): r for r in csv.DictReader(f) if r["producto"] == "LH2"}
+    casos = [(4732.0, "43 × 4 732 m³\nmayor\nconstruido"), (10000.0, "20 × 10 000 m³"),
+             (40000.0, "5 × 40 000 m³\nofrecido\nhoy"), (200000.0, "1 × 200 000 m³\nconcepto")]
+    x = np.arange(len(casos))
+    k_t = np.array([float(filas[v]["capex_tanques_USD"]) for v, _ in casos]) / 1e6
+    k_r = np.array([float(filas[v]["capex_reliq_USD"]) for v, _ in casos]) / 1e6
+    bog = np.array([float(filas[v]["BOG_total_t_a"]) for v, _ in casos])
+    alfa = [1.0, 1.0, 1.0, 0.45]
+    fig, axs = plt.subplots(1, 2, figsize=(11.2, 4.6))
+    for i in range(len(casos)):
+        axs[0].bar(x[i], k_t[i], 0.62, color=AZUL, alpha=alfa[i],
+                   label="Estanques" if i == 0 else None)
+        axs[0].bar(x[i], k_r[i], 0.62, bottom=k_t[i], color=NARANJO, alpha=alfa[i],
+                   label="Relicuefactor" if i == 0 else None)
+        axs[0].text(x[i], k_t[i] + k_r[i] + 18, f"{k_t[i] + k_r[i]:.0f}", ha="center",
+                    fontsize=15, fontweight="bold", color=TINTA)
+        axs[1].bar(x[i], bog[i], 0.62, color=AZUL, alpha=alfa[i])
+        axs[1].text(x[i], bog[i] + 55, f"{bog[i]:,.0f}".replace(",", " "), ha="center",
+                    fontsize=15, fontweight="bold", color=TINTA)
+    for ax in axs:
+        ax.set_xticks(x)
+        ax.set_xticklabels([c[1].replace(" × ", " ×\n", 1) for c in casos], fontsize=12.5)
+        ax.grid(axis="x", visible=False)
+    axs[0].set_ylim(0, 960)
+    axs[1].set_ylim(0, 2900)
+    axs[0].set_ylabel("Inversión total / MUSD")
+    axs[1].set_ylabel("Evaporación (BOG) / t año⁻¹")
+    axs[0].set_title("Inversión total", loc="left", color=TINTA)
+    axs[1].set_title("Evaporación total", loc="left", color=TINTA)
+    axs[0].legend(frameon=False, loc="upper right")
+    fig.tight_layout(w_pad=3)
+    fig.savefig(os.path.join(FIG, "cr2_capex_bog_realista.png"), dpi=200)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     print("error Stochl & Knoll:", validacion())
     escala()
+    barras_realistas()
