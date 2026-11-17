@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="860" viewBox="0 0 900 860" font-family="Inter, Arial, Helvetica, sans-serif">
+  <title>Estanque esférico criogénico isobárico: modelo 1D (elaboración propia)</title>
+  <defs>
+    <linearGradient id="gradVapor" x1="0" y1="170" x2="0" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C24040"/>
+      <stop offset="0.5" stop-color="#E39A96"/>
+      <stop offset="1" stop-color="#FFF7F4"/>
+    </linearGradient>
+    <clipPath id="clipVapor">
+      <rect x="0" y="0" width="900" height="380"/>
+    </clipPath>
+    <marker id="flechaRoja" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#D32F2F"/>
+    </marker>
+    <marker id="flechaNegra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1A1A1A"/>
+    </marker>
+  </defs>
+
+  <!-- Aislación (anillo gris) -->
+  <circle cx="450" cy="450" r="320" fill="#C9C9C9" stroke="#1A1A1A" stroke-width="3"/>
+  <circle cx="450" cy="450" r="280" fill="#FFF7F4"/>
+
+  <!-- Vapor estratificado -->
+  <circle cx="450" cy="450" r="280" fill="url(#gradVapor)" clip-path="url(#clipVapor)"/>
+
+  <!-- Líquido saturado -->
+  <path d="M178.9 380 A280 280 0 1 0 721.1 380 Z" fill="#A8BCF2"/>
+
+  <!-- Pared interna e interfaz -->
+  <circle cx="450" cy="450" r="280" fill="none" stroke="#1A1A1A" stroke-width="3"/>
+  <line x1="178.9" y1="380" x2="721.1" y2="380" stroke="#1A1A1A" stroke-width="2.5"/>
+
+  <!-- Sección A(z) -->
+  <ellipse cx="450" cy="322" rx="240" ry="11" fill="none" stroke="#9E3030" stroke-width="2" stroke-dasharray="7 6" opacity="0.55"/>
+
+  <!-- Válvula y BOG -->
+  <rect x="438" y="104" width="24" height="28" fill="#1A1A1A"/>
+  <path d="M432 104 L468 92 L468 104 L432 92 Z" fill="#1A1A1A"/>
+  <path d="M462 52 C470 22 512 12 538 28 C560 8 604 20 600 50 C626 58 620 92 590 92 C574 108 536 104 526 88 C506 100 474 92 472 74 Z" fill="#D9605C" opacity="0.9"/>
+  <line x1="450" y1="92" x2="450" y2="38" stroke="#1A1A1A" stroke-width="3.5" marker-end="url(#flechaNegra)"/>
+
+  <!-- Calor del ambiente -->
+  <line x1="40" y1="270" x2="174" y2="270" stroke="#D32F2F" stroke-width="3.5" marker-end="url(#flechaRoja)"/>
+  <line x1="860" y1="270" x2="726" y2="270" stroke="#D32F2F" stroke-width="3.5" marker-end="url(#flechaRoja)"/>
+  <line x1="20" y1="600" x2="156" y2="600" stroke="#D32F2F" stroke-width="3.5" marker-end="url(#flechaRoja)"/>
+  <line x1="880" y1="600" x2="744" y2="600" stroke="#D32F2F" stroke-width="3.5" marker-end="url(#flechaRoja)"/>
+
+  <!-- eta_w: parte del calor de la pared del vapor que baja a la interfaz -->
+  <path d="M632 222 Q694 272 706 372" fill="none" stroke="#D32F2F" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#flechaRoja)"/>
+
+  <!-- Flujos en la interfaz -->
+  <line x1="400" y1="376" x2="400" y2="340" stroke="#1A1A1A" stroke-width="3" marker-end="url(#flechaNegra)"/>
+  <line x1="510" y1="340" x2="510" y2="376" stroke="#D32F2F" stroke-width="3" marker-end="url(#flechaRoja)"/>
+
+  <!-- Guía de la aislación -->
+  <line x1="716" y1="790" x2="668" y2="676" stroke="#4A4A4A" stroke-width="1.5"/>
+
+  <!-- Etiquetas -->
+  <g font-size="26" fill="#1A1A1A">
+    <text x="476" y="78" font-size="30" font-style="italic">Ḃ</text>
+    <text x="548" y="70" font-size="22" font-weight="600" fill="#FFFFFF">BOG</text>
+
+    <text x="70" y="254" font-style="italic" fill="#B71C1C">Q̇<tspan font-size="18" dy="7">V</tspan></text>
+    <text x="790" y="254" font-style="italic" fill="#B71C1C">Q̇<tspan font-size="18" dy="7">V</tspan></text>
+    <text x="40" y="584" font-style="italic" fill="#B71C1C">Q̇<tspan font-size="18" dy="7">L</tspan></text>
+    <text x="820" y="584" font-style="italic" fill="#B71C1C">Q̇<tspan font-size="18" dy="7">L</tspan></text>
+
+    <text x="712" y="200" font-style="italic" fill="#B71C1C">η<tspan font-size="18" dy="7">w</tspan><tspan dy="-7"> Q̇</tspan><tspan font-size="18" dy="7">V</tspan></text>
+
+    <text x="450" y="218" text-anchor="middle" font-style="italic" fill="#FFFFFF">T<tspan font-size="18" dy="7">V</tspan><tspan dy="-7">(z)</tspan></text>
+    <text x="450" y="268" text-anchor="middle" font-weight="600" fill="#3A0E0E">Vapor</text>
+    <text x="450" y="296" text-anchor="middle" font-size="19" fill="#3A0E0E">(térmicamente estratificado, sección A(z))</text>
+
+    <text x="366" y="362" font-style="italic">Ḃ<tspan font-size="18" dy="7">L</tspan></text>
+    <text x="522" y="362" font-style="italic" fill="#B71C1C">Q̇<tspan font-size="18" dy="7">VL</tspan></text>
+
+    <text x="450" y="406" text-anchor="middle" font-size="20">Interfaz</text>
+    <text x="640" y="420" font-style="italic">T<tspan font-size="18" dy="7">L</tspan></text>
+
+    <text x="450" y="570" text-anchor="middle" font-weight="600">Líquido</text>
+    <text x="450" y="598" text-anchor="middle" font-size="20">(bien mezclado, en ebullición, P = 1 atm)</text>
+
+    <text x="680" y="816" font-size="22" fill="#4A4A4A">Aislación</text>
+  </g>
+</svg>
