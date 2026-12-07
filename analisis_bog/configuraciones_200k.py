@@ -361,10 +361,6 @@ def main():
     figuras_escenarios(escen)
 
 
-if __name__ == "__main__":
-    main()
-
-
 # ---------------------------------------------------------------------------
 # Inversión adicional máxima que el ahorro de BOG justifica (VAN = 0 en H años)
 # ---------------------------------------------------------------------------
@@ -403,4 +399,5 @@ def inversion_justificable():
 
 
 if __name__ == "__main__":
+    main()
     inversion_justificable()
