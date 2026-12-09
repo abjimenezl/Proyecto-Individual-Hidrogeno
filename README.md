@@ -209,6 +209,6 @@ Se utilizó para la parte computacional y de organización del proyecto. No obst
 **c) Reflexión** (un párrafo propio, con al menos un error o limitación detectada y cómo se corrigió):
 Es una herramienta muy útil que permite disminuir el tiempo y costo asociado a la parte computacional y ser un apoyo importante a la hora de dividir tareas y sentar las bases de los formato de entrega. Uno de los errores fue que en un inicio no consideraba la cantidad de BOG sino que la proporción con el total de almacenamiento (BOR) en función de un horizonte tiempo, esto se debió principalmente a un problema con la instrucción dada en un inicio. La forma de corregir esto es con un prompt estructurado que sea claro con la instrucción. 
 
-Declaro que el texto de esta entrega es de mi autoría, que la información anterior es completa y veraz, y que puedo explicar todo el código entregado.
+Declaro que el texto de esta entrega es de mi autoría, que la información anterior es completa y que puedo explicar todo el código entregado.
 
 **Firma:** Alonso Jiménez López
