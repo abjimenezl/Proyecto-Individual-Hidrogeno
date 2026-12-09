@@ -68,7 +68,7 @@ Los principales resultados obtenidos fueron:
      - η_w 0,5–0,95: BOG −3 % a +5 % (respuesta a la brecha de la CR1).
 A partir de los resultados obtenidos, notamos que conviene tener estanques de mayor tamaño, ya que tienen una menor evaporación. No obstante, eso debe principalmente a un factor geométrico y a la escalabilidad del proyecto, ya que para altos niveles de llenado de los estanques el parametro η_w no es determinante en relación a los costos asociados a pérdidas por BOG. 
 
-Detalle de resultados y conclusiones: [`resultados.md`](resultados.md).
+Detalle de resultados y conclusiones: [`modelo.md`](modelo.md), secciones 6 y 7.
 
 ## 3. Verificación del código
 
@@ -96,10 +96,7 @@ La calibración conjunta son dos estanques reales de al NASA, 3 218 y 4 732 m³.
 ```
 Proyecto-Individual-Hidrogeno/
 ├── README.md                 # este archivo
-├── modelo.md                 # modelo físico, esquema y ecuaciones
-├── metodos_numericos.md      # métodos numéricos, estabilidad y precisión
-├── resultados.md             # caso base vs. caso nuevo, análisis y conclusiones
-├── ia/                       # prompts y conversaciones declarados (sección 8)
+├── modelo.md                 # modelo, métodos numéricos, resultados y conclusiones
 ├── CryoEvap/                 # CryoEvap (Huerta & Vesovic), sin modificar salvo:
 │   └── cryoevap/storage_tanks/spherical_tank.py   # ← modelo esférico (nuevo)
 └── analisis_bog/             # scripts de análisis, figuras y resultados
@@ -148,9 +145,9 @@ La tabla de qué script genera cada figura está en
 
 | Archivo | Contenido | Criterios |
 |---|---|---|
-| [`modelo.md`](modelo.md) | Sistema, supuestos, esquema físico, ecuaciones | 3, 4, 5 |
-| [`metodos_numericos.md`](metodos_numericos.md) | Métodos del código original y de la modificación; estabilidad y precisión | 6 |
-| [`resultados.md`](resultados.md) | Caso base vs. caso nuevo, análisis, conclusiones, limitaciones y trabajo futuro | 9, 10 |
+| [`modelo.md`](modelo.md) §1–4 | Sistema, supuestos, esquema físico, ecuaciones, modelo técnico-económico | 3, 4, 5 |
+| [`modelo.md`](modelo.md) §5 | Métodos del código original y de la modificación; estabilidad y precisión | 6 |
+| [`modelo.md`](modelo.md) §6–7 | Caso base vs. caso nuevo, análisis, conclusiones, limitaciones y trabajo futuro | 9, 10 |
 
 ## 7. Referencias
 
